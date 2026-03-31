@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ann Arbor Skyline Cross Country — Athletes</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="index-page">
+    <header class="site-header">
+      <h1><a href="index.html">Ann Arbor Skyline Cross Country</a></h1>
+      <p>Team athlete directory and meet archive</p>
+      <nav>
+        <ul>
+          <li><a class="active" href="index.html">Athletes</a></li>
+          <li><a href="mainMeets.html">Meets</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+
+      <section id="team-intro"></section>
+
+      <section>
+        <div class="control-bar" data-sort-target="#athletes-table">
+          <div class="control-group">
+            <label for="athlete-sort">Sort athletes</label>
+            <select id="athlete-sort" class="sort-select">
+              <option value="name-asc">Athlete name A to Z</option>
+              <option value="name-desc">Athlete name Z to A</option>
+            </select>
+          </div>
+          <button type="button" class="sort-button">Apply sort</button>
+        </div>
+      </section>
+
+      <section class="table-card">
+        <h2>Team athletes</h2>
+        <div class="table-wrap">
+          <table id="athletes-table">
+            <thead>
+              <tr>
+                <th scope="col">Athlete Name</th>
+                <th scope="col">Grade</th>
+                <th scope="col">Graduation Year</th>
+                <th scope="col">Best Time</th>
+                <th scope="col">Best Place</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <p>Built with data from GarrettData.csv, BeccaData.csv, and TeamProfile.csv.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

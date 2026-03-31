@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ann Arbor Skyline Cross Country — Meets</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="main-meets-page">
+    <header class="site-header">
+      <h1><a href="index.html">Ann Arbor Skyline Cross Country</a></h1>
+      <p>Meet archive for Skyline athletes</p>
+      <nav>
+        <ul>
+          <li><a href="index.html">Athletes</a></li>
+          <li><a class="active" href="mainMeets.html">Meets</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+
+      <section id="meet-intro"></section>
+
+      <section>
+        <div class="control-bar" data-sort-target="#meets-table">
+          <div class="control-group">
+            <label for="meet-sort">Sort meets</label>
+            <select id="meet-sort" class="sort-select">
+              <option value="name-asc">Meet name A to Z</option>
+              <option value="name-desc">Meet name Z to A</option>
+              <option value="date-asc">Date oldest to newest</option>
+              <option value="date-desc" selected>Date newest to oldest</option>
+            </select>
+          </div>
+          <button type="button" class="sort-button">Apply sort</button>
+        </div>
+      </section>
+
+      <section class="table-card">
+        <h2>All meets run by Garrett and Becca</h2>
+        <div class="table-wrap">
+          <table id="meets-table">
+            <thead>
+              <tr>
+                <th scope="col">Meet Name</th>
+                <th scope="col">Date</th>
+                <th scope="col">Athletes</th>
+                <th scope="col">Details</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <p>Built with data from GarrettData.csv, BeccaData.csv, and TeamProfile.csv.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
